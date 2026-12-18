@@ -1,0 +1,34 @@
+{
+  "name": "mybatis-jump",
+  "displayName": "MyBatis Jump (Local)",
+  "description": "在 Java MyBatis Mapper 方法与 XML 语句 id 之间 Ctrl/Cmd+点击跳转的轻量 VS Code 扩展，不依赖 Red Hat Java 或 MybatisX。",
+  "version": "0.0.1",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:java",
+    "onLanguage:xml"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "mybatisJump.refreshIndex",
+        "title": "MyBatis Jump: Refresh XML Index"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yy73/vscode-mybatis-jump.git"
+  },
+  "homepage": "https://github.com/yy73/vscode-mybatis-jump#readme",
+  "bugs": {
+    "url": "https://github.com/yy73/vscode-mybatis-jump/issues"
+  }
+}
